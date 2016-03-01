@@ -1,0 +1,63 @@
+__NOTITLE__ 
+= Python RPN 2.0  =
+{{:Python-RPN/2.0/navbox}}
+{| style="background-color:white; border: 0px #fff solid; width=82%">
+|-
+| 
+Python RPN is a collection of Python modules and scripts developed at RPN for scientific use. Its main purpose is to act as an augmented interface to [https://github.com/armnlib/librmn Librmn] functions: read, manipulate, interpolate and write RPN Std files data in Python with a very simple and minimalistic interface while also offering powerful lower level functions for special cases. 
+
+The Python RPN package can be used for fast prototyping and full development of production scripts.<br> It allows to use powerful python data analysis and visualisation tools like [http://www.numpy.org/ numpy], [http://www.scipy.org/ scipy] and [http://matplotlib.org/ matplotlib] among others. 
+
+__TOC__ 
+
+{{roundbox|
+This documentation refers to Python-RPN version 2.<br>
+For documentation on previous versions, head to [[Python-RPN/1.3|Python-RPN version 1 documentation]]
+}}
+|}
+
+== What's in  ==
+
+Python-RPN is mainly a collection of python libraries named the [[Python-RPN/2.0/rpnpy|rpnpy package]] along with a set of helper scripts that implements functions of these libraries.
+
+==== [[Python-RPN/2.0/bin|Scripts]]  ====
+
+{{:Python-RPN/2.0/bin}} 
+
+==== [[Python-RPN/2.0/rpnpy|rpnpy package]] classes and functions ====
+
+{{:Python-RPN/2.0/rpnpy}} 
+
+==== Compatibility modules for Python-RPN v1.3 scripts ====
+
+While these modules are considered deprecated, they are offered for backward compatibilty purpose.<br>
+For new scripts, please consider using the [[Python-RPN/2.0/rpnpy|rpnpy package]] classes and functions instead.
+* [[Python-RPN/2.0/Fstdc|Fstdc]]
+* [[Python-RPN/2.0/rpn_helpers|rpn_helpers]]
+* [[Python-RPN/2.0/rpnstd|RPNStd]]
+
+== How to use it  ==
+
+To use the scripts, see [[Python-RPN/2.0/bin|Scripts]] 
+
+To get a quick start guide on the library use, see the [[Python-RPN/2.0/tutorial|tutorial]] and the [[Python-RPN/2.0/examples|cookbook/examples]] 
+
+For the full API reference with examples for each functions and classes, dive into the [[Python-RPN/2.0/rpnpy|rpnpy package]]
+
+== How to migrate from previous versions ==
+
+If you have scripts using previous versions of Python-RPN, mainly the one using the [[Python-RPN/2.0/Fstdc|Fstdc]], [[Python-RPN/2.0/rpnstd|RPNStd]] and [[Python-RPN/2.0/rpn_helpers|rpn_helpers]] modules, '''wraper/compatibily classes and functions are available''' so your scripts can continue working with Python-RPN 2.0.
+{{roundbox|
+What changes do you need to do in your scripts written for Python-RPN v1.3 in order to use then with v2.0?<br>
+'''None!''' Simply load Pyhton-RPN v2.0 instead of v1.3
+
+: ''Please report any problem or diffence in behavior you encounter with these compatibility module compared to Python-RPN v1.3.''
+}}
+
+That being said, it would be a good idea to eventually migrate your code to the new classes an functions.
+
+Why should you migrate? ... stability, latest updates, new features, ... (ToDo)
+
+== Change Log  ==
+
+{{:Python-RPN/change-log}} 
