@@ -1,6 +1,6 @@
 = Python RPN 2.0  =
 {{:Python-RPN/2.0/navbox}}
-{| style="background-color:white; border: 0px #fff solid; width=82%">
+{| style="background-color:white; border: 0px #fff solid; width=82%"
 |-
 | 
 Python RPN is a collection of Python modules and scripts developed at RPN for scientific use. Its main purpose is to act as an augmented interface to [https://github.com/armnlib/librmn Librmn] functions: read, manipulate, interpolate and write RPN Std files data in Python with a very simple and minimalistic interface while also offering powerful lower level functions for special cases. 
