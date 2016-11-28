@@ -1,4 +1,3 @@
-__NOTITLE__ 
 = Python RPN 2.0  =
 {{:Python-RPN/2.0/navbox}}
 {| style="background-color:white; border: 0px #fff solid; width=82%">
